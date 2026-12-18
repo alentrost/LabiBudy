@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LabiBudy — Labirint 30 × 30</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="head">
+      <h1>LabiBudy</h1>
+      <span class="source">labirint 30 × 30 · mazegenerator.net</span>
+    </header>
+
+    <div class="board-frame">
+      <canvas id="labirint" width="620" height="620">
+        Brskalnik ne podpira elementa canvas.
+      </canvas>
+    </div>
+
+    <div class="controls">
+      <div class="actions">
+        <button id="btnStart" type="button">Začni</button>
+        <button id="btnReset" type="button">Ponastavi</button>
+        <button id="btnManual" type="button">Ročno</button>
+      </div>
+
+      <div class="colors" aria-label="Barva poti in oblačila">
+        <button class="color-dot selected" type="button" data-color="red" title="Rdeča" style="--c: #cc332b;"></button>
+        <button class="color-dot" type="button" data-color="blue" title="Modra" style="--c: #2463a6;"></button>
+        <button class="color-dot" type="button" data-color="amber" title="Oranžna" style="--c: #d67c16;"></button>
+        <button class="color-dot" type="button" data-color="teal" title="Turkizna" style="--c: #1a8a7d;"></button>
+      </div>
+
+      <label class="speed">
+        <span>Hitrost</span>
+        <input id="speed" type="range" min="3" max="55" value="14" />
+      </label>
+    </div>
+
+    <footer class="foot">
+      <span id="info">Korak 1 / 121</span>
+      <a href="assets/maze_30x30.png" target="_blank" rel="noopener">izvirnik 30×30 (PNG)</a>
+    </footer>
+  </main>
+
+  <script src="js/mazeData.js"></script>
+  <script src="js/maze.js"></script>
+</body>
+</html>

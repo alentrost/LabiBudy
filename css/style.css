@@ -1,0 +1,153 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #d4dfd0;
+  background-image:
+    radial-gradient(rgba(36, 64, 42, 0.11) 1.2px, transparent 1.2px),
+    linear-gradient(180deg, #dce6d7 0%, #c8d6c3 100%);
+  background-size: 20px 20px, 100% 100%;
+  color: #1f3122;
+  font-family: "Trebuchet MS", "Segoe UI", system-ui, sans-serif;
+  display: flex;
+  justify-content: center;
+  padding: 20px 16px 32px;
+}
+
+.wrap {
+  width: 100%;
+  max-width: 640px;
+}
+
+.head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  border-bottom: 2px solid #243b27;
+  padding-bottom: 6px;
+  margin-bottom: 14px;
+}
+
+.head h1 {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: #1c3120;
+}
+
+.source {
+  font-size: 0.82rem;
+  color: #465d49;
+}
+
+.board-frame {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border: 2.5px solid #243b27;
+  background: #f5efe0;
+  box-shadow: 5px 5px 0 rgba(36, 59, 39, 0.22);
+}
+
+#labirint {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 14px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.actions button {
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 6px 13px;
+  background: #f5efe0;
+  color: #1f3122;
+  border: 2px solid #243b27;
+  cursor: pointer;
+}
+
+.actions button:hover:not(:disabled),
+.actions button.is-active {
+  background: #243b27;
+  color: #f5efe0;
+}
+
+.actions button:disabled {
+  opacity: 0.42;
+  cursor: default;
+}
+
+.colors {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.color-dot {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid #243b27;
+  background: var(--c);
+  cursor: pointer;
+  padding: 0;
+}
+
+.color-dot.selected {
+  outline: 2px solid #243b27;
+  outline-offset: 2px;
+}
+
+.speed {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.speed input {
+  width: 100px;
+  accent-color: #243b27;
+  cursor: pointer;
+}
+
+.foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1.5px dashed rgba(36, 59, 39, 0.32);
+  font-size: 0.84rem;
+  color: #3f5542;
+}
+
+.foot a {
+  color: #1f3122;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.foot a:hover {
+  color: #cc332b;
+}
